@@ -185,3 +185,186 @@ campo-formulario{
     color: #e63946;
     font-size: 44px;
 }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0d0d18;
+    color: white;
+}
+
+header {
+    background: #121225;
+    padding: 20px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 30px;
+    color: white;
+}
+
+.logo span,
+h1 span,
+h2 span {
+    color: #b58aff;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.navbar a:hover {
+    color: #b58aff;
+}
+
+.inicio {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background: linear-gradient(120deg, #101024, #241542);
+}
+
+.conteudo {
+    max-width: 750px;
+}
+
+.destaque {
+    color: #b58aff;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.conteudo h2 {
+    margin-bottom: 20px;
+}
+
+.conteudo p {
+    line-height: 1.8;
+    color: #d1c9df;
+}
+
+.botao {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 25px;
+    background: #9b6bea;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.botao:hover {
+    background: #7845c8;
+    transform: translateY(-3px);
+}
+
+.secao {
+    padding: 75px 10%;
+    text-align: center;
+}
+
+.secao h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.secao p {
+    color: #d1c9df;
+    line-height: 1.8;
+    margin: 12px auto;
+    max-width: 800px;
+}
+
+.fundo {
+    background: #151528;
+}
+
+.card {
+    background: #22223b;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 15px auto;
+    max-width: 500px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border: 1px solid #b58aff;
+}
+
+.card h3 {
+    color: #b58aff;
+    margin-bottom: 12px;
+}
+
+.habilidades {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.habilidades .card {
+    width: 100%;
+    color: #eee;
+}
+
+footer {
+    background: #0a0a0e;
+    padding: 25px;
+    text-align: center;
+    color: #aaa;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    .navbar ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .inicio {
+        padding: 60px 7%;
+    }
+
+    .secao {
+        padding: 55px 7%;
+    }
+}
